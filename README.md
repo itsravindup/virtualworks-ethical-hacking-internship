@@ -103,3 +103,39 @@ Each task folder contains a `README.md` (the full report) and an `images/` folde
 
 - LinkedIn: [your profile URL]
 - Email: [your email]
+
+## Tools Used
+
+**Lab and Virtualization**
+
+<p>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Metasploitable%202-C0392B?style=for-the-badge&logo=linux&logoColor=white" alt="Metasploitable 2" />
+</p>
+
+**Scanning and Exploitation**
+
+<p>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/netdiscover-8E44AD?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="netdiscover" />
+</p>
+
+**Reconnaissance and OSINT**
+
+<p>
+  <img src="https://img.shields.io/badge/dig%20%2F%20nslookup-16A085?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="dig and nslookup" />
+  <img src="https://img.shields.io/badge/whois-D35400?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="whois" />
+  <img src="https://img.shields.io/badge/Google%20Dorking-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Dorking" />
+  <img src="https://img.shields.io/badge/Have%20I%20Been%20Pwned-1B1B1B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Have I Been Pwned" />
+</p>
+
+**Documentation and Workflow**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
